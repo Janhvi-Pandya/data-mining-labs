@@ -7,12 +7,6 @@ Each lab emphasizes **data preparation, algorithmic comparison, and analytical d
 
 ---
 
-
-
->  **Note:** HTML versions are included for fast, recruiter-friendly viewing without running the notebooks.
-
----
-
 ##  Lab Overview
 
 ### **Lab 01 — Exploratory Data Analysis & Preprocessing**
